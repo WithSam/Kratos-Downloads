@@ -105,3 +105,7 @@ Your boards, projects and notes are saved on your own Mac. If you use an AI agen
 Some sites need two free helpers. If you have <a href="https://brew.sh">Homebrew</a>, paste this into Terminal, then reopen Kratos:
 <pre>brew install yt-dlp ffmpeg</pre>
 </details>
+
+---
+
+[Privacy policy](PRIVACY.md)
