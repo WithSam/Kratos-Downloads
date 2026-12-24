@@ -84,7 +84,13 @@ Codex works too, if you use that instead.
 <details>
 <summary><b>How do I update it?</b></summary>
 <br>
-Kratos tells you. When a new version is out, an <b>Update</b> button appears at the bottom of the sidebar. Press it, and Kratos closes, updates and opens again. Your tabs, boards and projects stay.<br><br>To check yourself, open the <b>Kratos</b> menu at the top of the screen and choose <b>Check for Updates…</b>
+Kratos tells you. When a new version is out, a small window appears in the bottom-right corner. Press <b>Update now</b>, and Kratos closes, updates and opens again. Your tabs, boards and projects stay.<br><br>To check yourself, open the <b>Kratos</b> menu at the top of the screen and choose <b>Check for Updates…</b>
+</details>
+
+<details>
+<summary><b>How do I ask for a feature or report a bug?</b></summary>
+<br>
+Press <b>Feedback</b> at the bottom of the sidebar. Choose <b>Feature request</b> or <b>Bug</b>, fill it in, and add pictures or videos if they help. You don't need an account.
 </details>
 
 <details>
