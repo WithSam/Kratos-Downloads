@@ -57,6 +57,12 @@ Everything you save from the web lands in **Boards**. Group it, add captions and
 
 <img src="docs/guide/skills.png" alt="The Skills library, with categories on the left and a list of skills" width="100%">
 
+## Keep your things on every Mac (optional)
+
+Click **Sign in** at the bottom of the sidebar and choose your Google account. If Google shows a box for Google Drive, tick it.
+
+Kratos then remembers your bookmarks, home page apps, stacks, boards, projects and settings. Sign in on another Mac and they are all there. Tabs, history, passwords, chats and password-protected projects stay on your Mac.
+
 ## Turn on the AI (optional)
 
 Everything above works without it, apart from the AI summaries. To chat with Claude inside Kratos, or tell Kratos what to do in plain words:
@@ -96,7 +102,7 @@ Press <b>Feedback</b> at the bottom of the sidebar. Choose <b>Feature request</b
 <details>
 <summary><b>Where are my things kept?</b></summary>
 <br>
-Your boards, projects and notes are saved on your own Mac. If you use an AI agent, what you send it goes to that service. Kratos also checks this page now and then to see if a new version is out.
+Your boards, projects and notes are saved on your own Mac. If you sign in with Google, a copy is also kept in a private folder in your own Google Drive, which only you and Kratos can open. If you use an AI agent, what you send it goes to that service. Kratos also checks this page now and then to see if a new version is out.
 </details>
 
 <details>
@@ -108,4 +114,4 @@ Some sites need two free helpers. If you have <a href="https://brew.sh">Homebrew
 
 ---
 
-[Privacy policy](PRIVACY.md)
+[Privacy policy](https://github.com/WithSam/Kratos-Downloads/blob/main/PRIVACY.md)
